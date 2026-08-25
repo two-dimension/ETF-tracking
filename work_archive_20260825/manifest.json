@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-08-11T22:16:39",
+  "cutoff": "2026-08-11",
+  "source_notes": [
+    "Tencent fqkline for target ETF prices.",
+    "AkShare fund_etf_spot_ths for THS ETF NAV snapshot.",
+    "PDF screenshots for THS ETF funding-module flow observations."
+  ],
+  "files": {
+    "price_daily_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\target_price_60d.csv",
+    "price_summary_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\target_price_summary.csv",
+    "pdf_flow_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\pdf_flow_raw.csv",
+    "huijin_daily_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\huijin_daily.csv",
+    "tech_group_daily_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\tech_group_daily.csv",
+    "category_summary_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\category_summary.csv",
+    "classification_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\etf_classification.csv",
+    "ths_snapshot_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\ths_target_snapshot.csv",
+    "huijin_framework_daily_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\huijin_framework_daily.csv",
+    "huijin_framework_window_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\huijin_framework_window.csv",
+    "huijin_framework_contribution_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\huijin_framework_contribution.csv",
+    "huijin_framework_streak_anomaly_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\huijin_framework_streak_anomaly.csv",
+    "tech_framework_daily_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\tech_framework_daily.csv",
+    "tech_framework_summary_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\tech_framework_summary.csv",
+    "framework_checklist_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\framework_checklist.csv",
+    "estimated_flow_universe_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\estimated_flow_universe.csv",
+    "estimated_flow_daily_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\estimated_flow_daily.csv",
+    "estimated_flow_window_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\estimated_flow_window.csv",
+    "estimated_flow_top_etf_csv": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\estimated_flow_top_etf.csv",
+    "manifest_json": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\work\\manifest.json"
+  },
+  "charts": {
+    "huijin_daily_cum": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\outputs\\huijin_daily_cum.png",
+    "flow_heatmap": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\outputs\\flow_heatmap.png",
+    "tech_group_cum": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\outputs\\tech_group_cum.png",
+    "flow_return_divergence": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\outputs\\flow_return_divergence.png",
+    "target_etf_60d_return": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\outputs\\target_etf_60d_return.png"
+  },
+  "markdown": "C:\\Users\\25335\\Documents\\Codex\\2026-08-11\\etf-etf-etf-etf-etf-60\\outputs\\ETF资金流复盘.md"
+}

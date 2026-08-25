@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-08-25T12:08:04",
+  "report_date": "2026-08-24",
+  "akshare_version": "1.18.84",
+  "share_history_start": "2026-03-30",
+  "share_history_end": "2026-08-24",
+  "share_rows": 154593,
+  "huijin_count": 14,
+  "tech_count": 206,
+  "nav_latest_date": "2026-08-24",
+  "calculation": "日度净流入/流出=(当日基金份额-上一交易日基金份额)×最新单位净值÷100000000",
+  "source_notes": [
+    "上交所ETF份额: AkShare fund_etf_scale_sse",
+    "深交所ETF份额: AkShare fund_scale_daily_szse；接口缺失或失败时使用深交所公开ShowReport接口",
+    "ETF最新单位净值: AkShare fund_etf_spot_ths，失败时使用fund_etf_fund_daily_em",
+    "ETF基金名称: AkShare fund_etf_spot_em（东方财富实时行情名称）；缺失时回退至净值名称和交易所简称",
+    "行情代表ETF: 腾讯前复权日线stock_zh_a_hist_tx，失败时使用新浪fund_etf_hist_sina"
+  ]
+}
